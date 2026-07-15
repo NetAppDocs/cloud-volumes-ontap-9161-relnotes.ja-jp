@@ -18,6 +18,7 @@ summary: これらの既知の制限は、Amazon Web Services のCloud Volumes O
 
 
 
+[[aws-outpost-limitations]]
 == AWS Outpost の制限
 
 AWS Outpost がある場合は、作業環境ウィザードで Outpost VPC を選択して、その Outpost にCloud Volumes ONTAP をデプロイできます。エクスペリエンスは、AWS にある他の VPC と同じです。最初に AWS Outpost にコネクタをデプロイする必要があることに注意してください。
@@ -31,6 +32,7 @@ AWS Outpost がある場合は、作業環境ウィザードで Outpost VPC を�
 
 
 
+[[flash-cache-limitations]]
 == フラッシュキャッシュの制限
 
 C5D および R5D インスタンス タイプには、 Cloud Volumes ONTAP が_Flash Cache_ として使用するローカル NVMe ストレージが含まれます。次の制限に注意してください。
@@ -44,12 +46,14 @@ BlueXPからボリュームを作成するときにストレージ効率を選�
 
 
 
+[[false-alarms-reported-by-amazon-cloudwatch]]
 == Amazon CloudWatch によって報告された誤報
 
 Cloud Volumes ONTAPはアイドル時にCPUを解放しないため、 https://aws.amazon.com/cloudwatch/["Amazon クラウドウォッチ"^] EC2 インスタンスの CPU 使用率が 100% であるため、CPU 使用率が高いという警告が報告されることがあります。このアラームは無視できます。  ONTAP統計コマンドは、CPU の実際の使用状況を表示します。
 
 
 
+[[cloud-volumes-ontap-ha-pairs-do-not-support-immediate-storage-giveback]]
 == Cloud Volumes ONTAP HAペアは即時ストレージギブバックをサポートしていません
 
 ノードが再起動した後、パートナーはストレージを返す前にデータを同期する必要があります。データの再同期にかかる時間は、ノードがダウンしている間にクライアントによって書き込まれたデータの量と、ギブバック時のデータ書き込み速度によって異なります。

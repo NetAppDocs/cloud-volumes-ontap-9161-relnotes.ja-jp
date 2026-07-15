@@ -20,6 +20,7 @@ Cloud Volumes ONTAP 9.16.1 には新しい機能強化が含まれています�
 
 
 
+[[9-16-1-p12-14-may-2026]]
 == 9.16.1 P12（2026年5月14日）
 
 Cloud Volumes ONTAP 9.16.1 P12パッチがすべてのクラウドプロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチリリースにアップグレードするように要求します。
@@ -28,6 +29,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p11-17-february-2026]]
 == 9.16.1 P11（17 February 2026）
 
 Cloud Volumes ONTAP 9.16.1 P11パッチがすべてのクラウドプロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチリリースにアップグレードするように要求します。
@@ -36,6 +38,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p10-22-december-2025]]
 == 9.16.1 P10（2025年12月22日）
 
 Cloud Volumes ONTAP 9.16.1 P10 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -44,6 +47,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p9-04-december-2025]]
 == 9.16.1 P9（2025年12月4日）
 
 Cloud Volumes ONTAP 9.16.1 P9 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -52,6 +56,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p8-16-october-2025]]
 == 9.16.1 P8（2025年10月16日）
 
 Cloud Volumes ONTAP 9.16.1 P8 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -60,6 +65,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p7-09-october-2025]]
 == 9.16.1 P7（2025年10月9日）
 
 Cloud Volumes ONTAP 9.16.1 P7 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -68,6 +74,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p6-09-october-2025]]
 == 9.16.1 P6（2025年10月9日）
 
 Cloud Volumes ONTAP 9.16.1 P6 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -76,6 +83,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p5-28-july-2025]]
 == 9.16.1 P5（2025年7月28日）
 
 Cloud Volumes ONTAP 9.16.1 P5 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -84,6 +92,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p4-08-july-2025]]
 == 9.16.1 P4（2025年7月8日）
 
 Cloud Volumes ONTAP 9.16.1 P4 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -92,6 +101,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p3-29-may-2025]]
 == 9.16.1 P3（2025年5月29日）
 
 Cloud Volumes ONTAP 9.16.1 P3 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -100,6 +110,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p2-17-april-2025]]
 == 9.16.1 P2（2025年4月17日）
 
 Cloud Volumes ONTAP 9.16.1 P2 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -108,6 +119,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-p1-17-april-2025]]
 == 9.16.1 P1（2025年4月17日）
 
 Cloud Volumes ONTAP 9.16.1 P1 パッチが、すべてのクラウド プロバイダーでアップグレードできるようになりました。コンソールは、既存のシステムをこのパッチ リリースにアップグレードするように要求します。
@@ -116,18 +128,21 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-16-1-ga-06-march-2025]]
 == 9.16.1 GA（2025年3月6日）
 
 Cloud Volumes ONTAP 9.16.1 一般提供リリースが、AWS、Azure、Google Cloud での展開およびアップグレードに利用できるようになりました。
 
 
 
+[[upgrade-notes]]
 == アップグレードノート
 
 このリリースへのアップグレードの詳細については、これらのメモをお読みください。
 
 
 
+[[how-to-upgrade]]
 === アップグレード方法
 
 Cloud Volumes ONTAPのアップグレードはコンソールから完了する必要があります。System Manager または CLI を使用してCloud Volumes ONTAP をアップグレードしないでください。システムの安定性に影響を与える可能性があります。
@@ -136,12 +151,14 @@ link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap
 
 
 
+[[supported-upgrade-path]]
 === サポートされているアップグレード パス
 
 AWS、Azure、Google Cloud の 9.15.1 リリースからCloud Volumes ONTAP 9.16.1 にアップグレードできます。コンソールでは、対象となるCloud Volumes ONTAPシステムをこのリリースにアップグレードするように求められます。
 
 
 
+[[downtime]]
 === ダウンタイム
 
 * 単一ノード システムをアップグレードすると、システムが最大 25 分間オフラインになり、その間に I/O が中断されます。

@@ -18,6 +18,7 @@ AWS では、いくつかのCloud Volumes ONTAP構成がサポートされてい
 
 
 
+[[supported-number-of-nodes]]
 == サポートされるノード数
 
 Cloud Volumes ONTAP は、 AWS で単一ノード システムとして、またフォールト トレランスと中断のない運用を実現する高可用性 (HA) ノード ペアとして利用できます。
@@ -26,12 +27,14 @@ Cloud Volumes ONTAP は、 AWS で単一ノード システムとして、また
 
 
 
+[[supported-storage]]
 == サポートされているストレージ
 
 Cloud Volumes ONTAP は、データ階層化のために、いくつかの種類の EBS ディスクと S3 オブジェクト ストレージをサポートしています。最大ストレージ容量は、選択したライセンスによって決まります。
 
 
 
+[[storage-support-by-license]]
 === ライセンスによるストレージサポート
 
 各ライセンスは異なる最大システム容量をサポートします。最大システム容量には、ディスクベースのストレージと、データ階層化に使用されるオブジェクト ストレージが含まれます。  NetApp はこの制限を超えることをサポートしていません。
@@ -112,6 +115,7 @@ Cloud Volumes ONTAP は、データ階層化のために、いくつかの種類
 ====
 
 
+[[supported-disk-sizes]]
 === サポートされているディスクサイズ
 
 AWS では、アグリゲートには最大 6 個の同じサイズのディスクを含めることができます。ただし、Amazon EBS Elastic Volumes 機能をサポートする構成の場合、アグリゲートには最大 8 個のディスクを含めることができます。 https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/concept-aws-elastic-volumes.html["エラスティックボリュームのサポートについて詳しくはこちら"^]
@@ -154,13 +158,14 @@ AWS では、アグリゲートには最大 6 個の同じサイズのディス�
 |===
 
 
+[[supported-ec2-compute]]
 == サポートされているEC2コンピューティング
 
 各Cloud Volumes ONTAPライセンスは、異なる EC2 インスタンス タイプをサポートします。便宜上、以下の表に、サポートされている各インスタンス タイプの vCPU、RAM、および帯域幅を示します。 https://aws.amazon.com/ec2/instance-types/["EC2インスタンスタイプに関する最新かつ完全な詳細についてはAWSを参照してください。"^] 。
 
 Cloud Volumes ONTAP は、予約済みまたはオンデマンドの EC2 インスタンスで実行できます。他のインスタンスタイプを使用するソリューションはサポートされていません。
 
-以下の表に示す帯域幅は、各インスタンスタイプに記載されている AWS の制限と一致しています。これらの制限は、Cloud Volumes ONTAP が提供できるものと完全には一致しません。期待されるパフォーマンスについては、 https://www.netapp.com/pdf.html?item=/media/9088-tr4383pdf.pdf["NetAppテクニカルレポート4383：Amazon Web Servicesにおけるアプリケーションワークロードを用いたCloud Volumes ONTAPのパフォーマンス特性"^] 。
+以下の表に示す帯域幅は、各インスタンスタイプに記載されている AWS の制限と一致しています。これらの制限は、Cloud Volumes ONTAP が提供できるものと完全には一致しません。期待されるパフォーマンスについては、 https://www.netapp.com/pdf.html?item=/media/9088-tr4383.pdf["NetAppテクニカルレポート4383：Amazon Web Servicesにおけるアプリケーションワークロードを用いたCloud Volumes ONTAPのパフォーマンス特性"^]を参照してください。
 
 [cols="8*"]
 |===
@@ -257,6 +262,7 @@ AWS ローカルゾーンのこれらのインスタンスタイプでは、高�
 
 
 
+[[c4-m4-and-r4-instances-no-longer-supported]]
 === c4、m4、r4インスタンスはサポートされなくなりました
 
 Cloud Volumes ONTAP は、 AWS の c4、m4、および r4 EC2 インスタンス タイプをサポートしなくなりました。システムが c4、m4、または r4 インスタンスで実行されている場合は、c5、m5、または r5 インスタンスに変更します。インスタンスタイプを変更するまで、このリリースにアップグレードすることはできません。
@@ -272,6 +278,7 @@ link:https://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-change-ec2-in
 
 
 
+[[supported-regions]]
 == サポートされている地域
 
 AWSリージョンのサポートについては、 https://bluexp.netapp.com/cloud-volumes-global-regions["Cloud Volumes グローバルリージョン"^] 。

@@ -20,6 +20,15 @@ Cloud Volumes ONTAP 9.16.1 には新しい機能強化が含まれています�
 
 
 
+[[9-16-1-p13-22-july-2026]]
+== 9.16.1 P13 (2026年7月22日)
+
+Cloud Volumes ONTAP 9.16.1 P13パッチが、すべてのクラウドプロバイダー向けにアップグレード可能になりました。コンソールに、既存のシステムをこのパッチリリースにアップグレードするよう促すメッセージが表示されます。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.16.1P13["P13パッチで修正されたバグのリストを表示する"^]（NetApp Support Site へのログインが必要です）。
+
+
+
 [[9-16-1-p12-14-may-2026]]
 == 9.16.1 P12（2026年5月14日）
 

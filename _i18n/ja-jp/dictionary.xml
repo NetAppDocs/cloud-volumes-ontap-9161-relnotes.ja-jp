@@ -889,4 +889,9 @@
   <block id="13cccf82829c452d3aec19fec4f5c89c" category="paragraph">Cloud Volumes ONTAP 9.16.1 P13パッチが、すべてのクラウドプロバイダー向けにアップグレード可能になりました。コンソールに、既存のシステムをこのパッチリリースにアップグレードするよう促すメッセージが表示されます。</block>
   <block id="fc8e67b0bd5bbf26831e34a1066ac996" category="inline-link-macro">P13パッチで修正されたバグのリストを表示する</block>
   <block id="bf44c877f50abe9dc5ccb90ef97cdffa" category="paragraph"><block ref="0d259c288204b1a79febc5f98a1e71dc" category="inline-link-macro-rx"></block>（NetApp Support Site へのログインが必要です）。</block>
+  <block id="fa8e0870998c1b390486f17e489a39a0" category="section-title">9.16.1 P16HF1（2 November 2026）</block>
+  <block id="7e3f3848e49cea1639242c469ba3398f" category="paragraph">すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.16.1 P16HF1パッチが利用可能になりました。このパッチは、9.16.1向けのONTAPホットフィックスと互換性があります。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console エージェント 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>

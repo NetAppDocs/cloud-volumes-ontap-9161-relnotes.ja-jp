@@ -20,6 +20,17 @@ Cloud Volumes ONTAP 9.16.1 には新しい機能強化が含まれています�
 
 
 
+[[9-16-1-p16hf2-30-november-2026]]
+== 9.16.1 P16HF2（30 November 2026）
+
+すべてのクラウドプロバイダーのCloud Volumes ONTAPで、9.16.1 P16HF2パッチが利用可能になりました。このパッチは、9.16.1向けのONTAPホットフィックスと互換性があります。
+
+Cloud Volumes ONTAPシステムの場合、Consoleでこのホットフィックスへのアップグレードを求められることがあります。ただし、このホットフィックスがサポートされるのは、Consoleエージェントのバージョンが4.12.0以降の場合のみです。Consoleエージェントのバージョンが4.12.0より前の場合は、プロンプトを無視してください。
+
+link:https://docs.netapp.com/us-en/console-setup-admin/whats-new.html#console-agent-4-12-0["Console エージェント 4.12.0"^]
+
+
+
 [[9-16-1-p16hf1-2-november-2026]]
 == 9.16.1 P16HF1（2 November 2026）
 
